@@ -248,6 +248,12 @@ header {
   align-items: start;
 }
 
+.side-stack {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
 .timeline {
   display: grid;
   gap: 16px;

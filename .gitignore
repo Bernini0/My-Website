@@ -1,4 +1,5 @@
-*.pdf
+# *.pdf
 *.tex
 magick.css
 styles.css
+neobrutalism.css
